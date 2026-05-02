@@ -39,13 +39,16 @@ You should see a 3D view of the maze on the monitor. The `uio` pins are all outp
 
 ## External hardware
 A VGA PMOD connected to `uo_out`:
- 
+
 | `uo_out` bit | Signal |
-|---|---|
-| 0 | hsync (active low) |
-| 1 | vsync (active low) |
-| 3:2 | Red (2 bits, MSB first) |
-| 5:4 | Green (2 bits, MSB first) |
-| 7:6 | Blue (2 bits, MSB first) |
+|-----|----------|
+| 0 | R1 |
+| 1 | G1 |
+| 2 | B1 |
+| 3 | vsync (active low) |
+| 4 | R0 |
+| 5 | G0 |
+| 6 | B0 |
+| 7 | hsync (active low) | 
  
 Any VGA monitor that accepts 640x480 at 60 Hz.

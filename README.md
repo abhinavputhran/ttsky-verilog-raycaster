@@ -36,14 +36,14 @@ Renders a first-person 3D view of a hardcoded 32x32 maze using the DDA raycastin
 
 | Bit | Function |
 |-----|----------|
-| 0 | hsync (active low) |
-| 1 | vsync (active low) |
-| 2 | red[0] |
-| 3 | red[1] |
-| 4 | green[0] |
-| 5 | green[1] |
-| 6 | blue[0] |
-| 7 | blue[1] |
+| 0 | R1 |
+| 1 | G1 |
+| 2 | B1 |
+| 3 | vsync (active low) |
+| 4 | R0 |
+| 5 | G0 |
+| 6 | B0 |
+| 7 | hsync (active low) |
 
 ### Bidirectional (`uio`, all outputs)
 

@@ -39,12 +39,15 @@ module tt_um_abhinavputhran_raycast (
   wire [5:0] dbg_angle;
   wire [3:0] dbg_pos;
 
-  assign uo_out[0] = hsync_n;
-  assign uo_out[1] = vsync_n;
-  assign uo_out[3:2] = rgb[5:4];  // red
-  assign uo_out[5:4] = rgb[3:2];  // green
-  assign uo_out[7:6] = rgb[1:0];  // blue
-
+  assign uo_out[0] = rgb[5];   // R1
+  assign uo_out[1] = rgb[3];   // G1
+  assign uo_out[2] = rgb[1];   // B1
+  assign uo_out[3] = vsync_n;
+  assign uo_out[4] = rgb[4];   // R0
+  assign uo_out[5] = rgb[2];   // G0
+  assign uo_out[6] = rgb[0];   // B0
+  assign uo_out[7] = hsync_n;
+  
   // Debug on uio
   assign uio_out[5:0] = dbg_angle;   // angle index 0-63
   assign uio_out[6] = dbg_pos[1];  // pos_x map cell bit
